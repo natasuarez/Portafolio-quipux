@@ -12,6 +12,7 @@
   "dependencies": {
     "react": "^19.1.1",
     "react-dom": "^19.1.1",
+    "rollup": "^4.49.0",
     "styled-components": "^6.1.19"
   },
   "devDependencies": {
@@ -23,6 +24,19 @@
     "eslint-plugin-react-hooks": "^5.2.0",
     "eslint-plugin-react-refresh": "^0.4.20",
     "globals": "^16.3.0",
-    "vite": "^7.1.2"
-  }
+    "vite": "^7.1.3"
+  },
+  "description": "Este proyecto es un **portafolio web** creado por el semillero como práctica de desarrollo frontend con **React + Vite**.  \r Aquí aprenderás a estructurar un proyecto moderno, modular y fácil de mantener.",
+  "main": "eslint.config.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jjgarciau/Portafolio-quipux.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/jjgarciau/Portafolio-quipux/issues"
+  },
+  "homepage": "https://github.com/jjgarciau/Portafolio-quipux#readme"
 }
